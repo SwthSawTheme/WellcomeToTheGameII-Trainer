@@ -1,0 +1,7 @@
+{
+    "Title": "Wellcome To The Game II",
+    "build": "1.0",
+    "module": "mono.dll",
+    "endereco": "00269180",
+    "offsets": ["90","48","30","40","10","40","FB8"]
+}
