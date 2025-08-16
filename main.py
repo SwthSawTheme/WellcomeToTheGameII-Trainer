@@ -1,6 +1,6 @@
-from models.inject import *
+from models.display import *
 
 
 if __name__ == "__main__":
-    dosCoin(400)
-    print("injetado 400 dos coins")
+    app = WellGame()
+    app.mainloop()
